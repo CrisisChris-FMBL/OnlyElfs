@@ -1,0 +1,4225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUMBBL Blackbox Trophy Standings - OnlyElfs - Season 1</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: #f4f4f4;
+        color: #222;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+
+    .info {
+        font-size: 12px;
+        color: #555;
+        margin-bottom: 18px;
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        background: white;
+    }
+
+    th, td {
+        padding: 7px 9px;
+        border-bottom: 1px solid #ddd;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    th {
+        background: #333;
+        color: white;
+    }
+
+    .coach-row {
+        background: #e8e8e8;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .coach-row:hover {
+        background: #d8d8d8;
+    }
+
+    .coach-name, .team-name {
+        text-align: left;
+    }
+
+    .team-row {
+        background: #fff;
+    }
+
+    .team-row td:first-child {
+        border-left: 4px solid #bbb;
+    }
+
+    a {
+        color: #245b8f;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>FUMBBL Blackbox Trophy Standings - OnlyElfs - Season 1</h1>
+
+<div class="info">
+    Coaches: 133
+    |
+    Teams: 175
+    |
+    Only coaches and teams with Score > 0 included
+    |
+    Rosters: Dark Elf, High Elf, Wood Elf, Elven Union
+    |
+    Data retrieved: 25 Dec 2026 23:14 [servertime]
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Coach / Roster</th>
+            <th>Roster Lead</th>
+            <th>Games</th>
+            <th>Win</th>
+            <th>Draw</th>
+            <th>Lose</th>
+            <th>Score</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+            <tr class="coach-row" onclick="toggleCoach('coach-0')">
+                <td>1</td>
+                <td class="coach-name">Justicium</td>
+                <td>2</td>
+                <td>80</td>
+                <td>52</td>
+                <td>18</td>
+                <td>10</td>
+                <td>61</td>
+            </tr>
+        
+                <tr class="team-row coach-0" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891652" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>Yes</td>
+                    <td>40</td>
+                    <td>29</td>
+                    <td>7</td>
+                    <td>4</td>
+                    <td>32.5</td>
+                </tr>
+            
+                <tr class="team-row coach-0" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891654" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>Yes</td>
+                    <td>40</td>
+                    <td>23</td>
+                    <td>11</td>
+                    <td>6</td>
+                    <td>28.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-1')">
+                <td>2</td>
+                <td class="coach-name">happygrue</td>
+                <td>0</td>
+                <td>80</td>
+                <td>53</td>
+                <td>14</td>
+                <td>13</td>
+                <td>60</td>
+            </tr>
+        
+                <tr class="team-row coach-1" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890488" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>28</td>
+                    <td>7</td>
+                    <td>5</td>
+                    <td>31.5</td>
+                </tr>
+            
+                <tr class="team-row coach-1" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890489" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>25</td>
+                    <td>7</td>
+                    <td>8</td>
+                    <td>28.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-2')">
+                <td>3</td>
+                <td class="coach-name">Malmir</td>
+                <td>0</td>
+                <td>76</td>
+                <td>46</td>
+                <td>16</td>
+                <td>14</td>
+                <td>54</td>
+            </tr>
+        
+                <tr class="team-row coach-2" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891082" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>39</td>
+                    <td>26</td>
+                    <td>6</td>
+                    <td>7</td>
+                    <td>29</td>
+                </tr>
+            
+                <tr class="team-row coach-2" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891078" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>37</td>
+                    <td>20</td>
+                    <td>10</td>
+                    <td>7</td>
+                    <td>25</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-3')">
+                <td>4</td>
+                <td class="coach-name">PurpleChest</td>
+                <td>1</td>
+                <td>80</td>
+                <td>44</td>
+                <td>16</td>
+                <td>20</td>
+                <td>52</td>
+            </tr>
+        
+                <tr class="team-row coach-3" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890708" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>Yes</td>
+                    <td>40</td>
+                    <td>22</td>
+                    <td>9</td>
+                    <td>9</td>
+                    <td>26.5</td>
+                </tr>
+            
+                <tr class="team-row coach-3" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890696" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>22</td>
+                    <td>7</td>
+                    <td>11</td>
+                    <td>25.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-4')">
+                <td>5</td>
+                <td class="coach-name">Bendrig</td>
+                <td>0</td>
+                <td>80</td>
+                <td>36</td>
+                <td>25</td>
+                <td>19</td>
+                <td>48.5</td>
+            </tr>
+        
+                <tr class="team-row coach-4" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894470" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>20</td>
+                    <td>13</td>
+                    <td>7</td>
+                    <td>26.5</td>
+                </tr>
+            
+                <tr class="team-row coach-4" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894469" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>16</td>
+                    <td>12</td>
+                    <td>12</td>
+                    <td>22</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-5')">
+                <td>6</td>
+                <td class="coach-name">Nachtogen</td>
+                <td>0</td>
+                <td>80</td>
+                <td>36</td>
+                <td>18</td>
+                <td>26</td>
+                <td>45</td>
+            </tr>
+        
+                <tr class="team-row coach-5" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891028" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>17</td>
+                    <td>14</td>
+                    <td>9</td>
+                    <td>24</td>
+                </tr>
+            
+                <tr class="team-row coach-5" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891027" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>19</td>
+                    <td>4</td>
+                    <td>17</td>
+                    <td>21</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-6')">
+                <td>7</td>
+                <td class="coach-name">Arale</td>
+                <td>0</td>
+                <td>70</td>
+                <td>38</td>
+                <td>9</td>
+                <td>23</td>
+                <td>42.5</td>
+            </tr>
+        
+                <tr class="team-row coach-6" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891303" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>29</td>
+                    <td>14</td>
+                    <td>5</td>
+                    <td>10</td>
+                    <td>16.5</td>
+                </tr>
+            
+                <tr class="team-row coach-6" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891302" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>20</td>
+                    <td>12</td>
+                    <td>2</td>
+                    <td>6</td>
+                    <td>13</td>
+                </tr>
+            
+                <tr class="team-row coach-6" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891300" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>21</td>
+                    <td>12</td>
+                    <td>2</td>
+                    <td>7</td>
+                    <td>13</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-7')">
+                <td>8</td>
+                <td class="coach-name">kummo</td>
+                <td>0</td>
+                <td>80</td>
+                <td>32</td>
+                <td>19</td>
+                <td>29</td>
+                <td>41.5</td>
+            </tr>
+        
+                <tr class="team-row coach-7" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891888" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>18</td>
+                    <td>10</td>
+                    <td>12</td>
+                    <td>23</td>
+                </tr>
+            
+                <tr class="team-row coach-7" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891872" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>14</td>
+                    <td>9</td>
+                    <td>17</td>
+                    <td>18.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-8')">
+                <td>9</td>
+                <td class="coach-name">Elyoukey</td>
+                <td>0</td>
+                <td>64</td>
+                <td>33</td>
+                <td>15</td>
+                <td>16</td>
+                <td>40.5</td>
+            </tr>
+        
+                <tr class="team-row coach-8" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892641" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>32</td>
+                    <td>18</td>
+                    <td>6</td>
+                    <td>8</td>
+                    <td>21</td>
+                </tr>
+            
+                <tr class="team-row coach-8" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892639" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>32</td>
+                    <td>15</td>
+                    <td>9</td>
+                    <td>8</td>
+                    <td>19.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-9')">
+                <td>10</td>
+                <td class="coach-name">fxiii</td>
+                <td>1</td>
+                <td>40</td>
+                <td>28</td>
+                <td>5</td>
+                <td>7</td>
+                <td>30.5</td>
+            </tr>
+        
+                <tr class="team-row coach-9" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890950" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>Yes</td>
+                    <td>40</td>
+                    <td>28</td>
+                    <td>5</td>
+                    <td>7</td>
+                    <td>30.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-10')">
+                <td>11</td>
+                <td class="coach-name">JackH</td>
+                <td>0</td>
+                <td>39</td>
+                <td>34</td>
+                <td>12</td>
+                <td>11</td>
+                <td>28.5</td>
+            </tr>
+        
+                <tr class="team-row coach-10" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891218" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>23</td>
+                    <td>17</td>
+                    <td>9</td>
+                    <td>4</td>
+                    <td>17</td>
+                </tr>
+            
+                <tr class="team-row coach-10" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890979" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>16</td>
+                    <td>17</td>
+                    <td>3</td>
+                    <td>7</td>
+                    <td>11.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-11')">
+                <td>12</td>
+                <td class="coach-name">kingvan</td>
+                <td>0</td>
+                <td>37</td>
+                <td>33</td>
+                <td>4</td>
+                <td>7</td>
+                <td>28</td>
+            </tr>
+        
+                <tr class="team-row coach-11" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892523" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>33</td>
+                    <td>31</td>
+                    <td>4</td>
+                    <td>5</td>
+                    <td>26</td>
+                </tr>
+            
+                <tr class="team-row coach-11" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892520" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-12')">
+                <td>13</td>
+                <td class="coach-name">doclystria</td>
+                <td>1</td>
+                <td>40</td>
+                <td>22</td>
+                <td>9</td>
+                <td>9</td>
+                <td>26.5</td>
+            </tr>
+        
+                <tr class="team-row coach-12" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890305" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>Yes</td>
+                    <td>40</td>
+                    <td>22</td>
+                    <td>9</td>
+                    <td>9</td>
+                    <td>26.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-13')">
+                <td>14</td>
+                <td class="coach-name">The_Murker</td>
+                <td>0</td>
+                <td>41</td>
+                <td>20</td>
+                <td>13</td>
+                <td>8</td>
+                <td>26.5</td>
+            </tr>
+        
+                <tr class="team-row coach-13" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891389" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>23</td>
+                    <td>12</td>
+                    <td>5</td>
+                    <td>6</td>
+                    <td>14.5</td>
+                </tr>
+            
+                <tr class="team-row coach-13" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891390" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>18</td>
+                    <td>8</td>
+                    <td>8</td>
+                    <td>2</td>
+                    <td>12</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-14')">
+                <td>15</td>
+                <td class="coach-name">iena</td>
+                <td>0</td>
+                <td>56</td>
+                <td>19</td>
+                <td>14</td>
+                <td>23</td>
+                <td>26</td>
+            </tr>
+        
+                <tr class="team-row coach-14" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/898619" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>33</td>
+                    <td>10</td>
+                    <td>9</td>
+                    <td>14</td>
+                    <td>14.5</td>
+                </tr>
+            
+                <tr class="team-row coach-14" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/898620" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>23</td>
+                    <td>9</td>
+                    <td>5</td>
+                    <td>9</td>
+                    <td>11.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-15')">
+                <td>16</td>
+                <td class="coach-name">dashergeaux</td>
+                <td>0</td>
+                <td>40</td>
+                <td>22</td>
+                <td>7</td>
+                <td>11</td>
+                <td>25.5</td>
+            </tr>
+        
+                <tr class="team-row coach-15" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891478" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>22</td>
+                    <td>7</td>
+                    <td>11</td>
+                    <td>25.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-16')">
+                <td>17</td>
+                <td class="coach-name">Mattius</td>
+                <td>0</td>
+                <td>40</td>
+                <td>18</td>
+                <td>10</td>
+                <td>12</td>
+                <td>23</td>
+            </tr>
+        
+                <tr class="team-row coach-16" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895285" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>18</td>
+                    <td>10</td>
+                    <td>12</td>
+                    <td>23</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-17')">
+                <td>18</td>
+                <td class="coach-name">Loew</td>
+                <td>0</td>
+                <td>40</td>
+                <td>19</td>
+                <td>6</td>
+                <td>15</td>
+                <td>22</td>
+            </tr>
+        
+                <tr class="team-row coach-17" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891553" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>19</td>
+                    <td>6</td>
+                    <td>15</td>
+                    <td>22</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-18')">
+                <td>19</td>
+                <td class="coach-name">DaCoach</td>
+                <td>0</td>
+                <td>40</td>
+                <td>17</td>
+                <td>10</td>
+                <td>13</td>
+                <td>22</td>
+            </tr>
+        
+                <tr class="team-row coach-18" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891070" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>17</td>
+                    <td>10</td>
+                    <td>13</td>
+                    <td>22</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-19')">
+                <td>20</td>
+                <td class="coach-name">Strider84</td>
+                <td>0</td>
+                <td>27</td>
+                <td>19</td>
+                <td>6</td>
+                <td>2</td>
+                <td>22</td>
+            </tr>
+        
+                <tr class="team-row coach-19" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/897846" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>18</td>
+                    <td>13</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>14.5</td>
+                </tr>
+            
+                <tr class="team-row coach-19" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/897841" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>9</td>
+                    <td>6</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>7.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-20')">
+                <td>21</td>
+                <td class="coach-name">pizzamogul</td>
+                <td>0</td>
+                <td>40</td>
+                <td>16</td>
+                <td>9</td>
+                <td>15</td>
+                <td>20.5</td>
+            </tr>
+        
+                <tr class="team-row coach-20" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891760" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>16</td>
+                    <td>9</td>
+                    <td>15</td>
+                    <td>20.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-21')">
+                <td>22</td>
+                <td class="coach-name">Suppurax</td>
+                <td>0</td>
+                <td>40</td>
+                <td>16</td>
+                <td>7</td>
+                <td>17</td>
+                <td>19.5</td>
+            </tr>
+        
+                <tr class="team-row coach-21" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891206" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>16</td>
+                    <td>7</td>
+                    <td>17</td>
+                    <td>19.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-22')">
+                <td>23</td>
+                <td class="coach-name">Throweck</td>
+                <td>0</td>
+                <td>34</td>
+                <td>19</td>
+                <td>3</td>
+                <td>14</td>
+                <td>19.5</td>
+            </tr>
+        
+                <tr class="team-row coach-22" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891311" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>27</td>
+                    <td>17</td>
+                    <td>2</td>
+                    <td>10</td>
+                    <td>17</td>
+                </tr>
+            
+                <tr class="team-row coach-22" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891312" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>2.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-23')">
+                <td>24</td>
+                <td class="coach-name">Randy_Moss</td>
+                <td>0</td>
+                <td>40</td>
+                <td>13</td>
+                <td>12</td>
+                <td>20</td>
+                <td>18.5</td>
+            </tr>
+        
+                <tr class="team-row coach-23" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894004" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>20</td>
+                    <td>9</td>
+                    <td>6</td>
+                    <td>10</td>
+                    <td>11.5</td>
+                </tr>
+            
+                <tr class="team-row coach-23" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894000" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>20</td>
+                    <td>4</td>
+                    <td>6</td>
+                    <td>10</td>
+                    <td>7</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-24')">
+                <td>25</td>
+                <td class="coach-name">okostomi</td>
+                <td>0</td>
+                <td>26</td>
+                <td>15</td>
+                <td>6</td>
+                <td>5</td>
+                <td>18</td>
+            </tr>
+        
+                <tr class="team-row coach-24" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891690" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>26</td>
+                    <td>15</td>
+                    <td>6</td>
+                    <td>5</td>
+                    <td>18</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-25')">
+                <td>26</td>
+                <td class="coach-name">Gartch</td>
+                <td>0</td>
+                <td>31</td>
+                <td>13</td>
+                <td>10</td>
+                <td>8</td>
+                <td>18</td>
+            </tr>
+        
+                <tr class="team-row coach-25" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890215" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>17</td>
+                    <td>6</td>
+                    <td>6</td>
+                    <td>5</td>
+                    <td>9</td>
+                </tr>
+            
+                <tr class="team-row coach-25" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890218" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>4</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>5</td>
+                </tr>
+            
+                <tr class="team-row coach-25" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890216" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>8</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>4</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-26')">
+                <td>27</td>
+                <td class="coach-name">Ghorgrix</td>
+                <td>0</td>
+                <td>25</td>
+                <td>16</td>
+                <td>2</td>
+                <td>8</td>
+                <td>17</td>
+            </tr>
+        
+                <tr class="team-row coach-26" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892034" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>25</td>
+                    <td>16</td>
+                    <td>2</td>
+                    <td>8</td>
+                    <td>17</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-27')">
+                <td>28</td>
+                <td class="coach-name">tmoila</td>
+                <td>0</td>
+                <td>31</td>
+                <td>14</td>
+                <td>8</td>
+                <td>12</td>
+                <td>17</td>
+            </tr>
+        
+                <tr class="team-row coach-27" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890793" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>21</td>
+                    <td>8</td>
+                    <td>7</td>
+                    <td>9</td>
+                    <td>10.5</td>
+                </tr>
+            
+                <tr class="team-row coach-27" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890794" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3.5</td>
+                </tr>
+            
+                <tr class="team-row coach-27" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890792" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-28')">
+                <td>29</td>
+                <td class="coach-name">blackGigio</td>
+                <td>0</td>
+                <td>26</td>
+                <td>13</td>
+                <td>7</td>
+                <td>6</td>
+                <td>16.5</td>
+            </tr>
+        
+                <tr class="team-row coach-28" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890958" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>26</td>
+                    <td>13</td>
+                    <td>7</td>
+                    <td>6</td>
+                    <td>16.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-29')">
+                <td>30</td>
+                <td class="coach-name">Cloggy</td>
+                <td>0</td>
+                <td>20</td>
+                <td>14</td>
+                <td>5</td>
+                <td>1</td>
+                <td>16.5</td>
+            </tr>
+        
+                <tr class="team-row coach-29" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891904" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>12</td>
+                    <td>8</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>9.5</td>
+                </tr>
+            
+                <tr class="team-row coach-29" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891903" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>8</td>
+                    <td>6</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>7</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-30')">
+                <td>31</td>
+                <td class="coach-name">Carnis</td>
+                <td>0</td>
+                <td>18</td>
+                <td>14</td>
+                <td>3</td>
+                <td>1</td>
+                <td>15.5</td>
+            </tr>
+        
+                <tr class="team-row coach-30" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/896776" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>18</td>
+                    <td>14</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>15.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-31')">
+                <td>32</td>
+                <td class="coach-name">magikmoon</td>
+                <td>0</td>
+                <td>25</td>
+                <td>13</td>
+                <td>5</td>
+                <td>7</td>
+                <td>15.5</td>
+            </tr>
+        
+                <tr class="team-row coach-31" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895528" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>25</td>
+                    <td>13</td>
+                    <td>5</td>
+                    <td>7</td>
+                    <td>15.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-32')">
+                <td>33</td>
+                <td class="coach-name">BillBrasky</td>
+                <td>0</td>
+                <td>33</td>
+                <td>11</td>
+                <td>9</td>
+                <td>13</td>
+                <td>15.5</td>
+            </tr>
+        
+                <tr class="team-row coach-32" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890776" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>22</td>
+                    <td>7</td>
+                    <td>5</td>
+                    <td>10</td>
+                    <td>9.5</td>
+                </tr>
+            
+                <tr class="team-row coach-32" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890775" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>11</td>
+                    <td>4</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>6</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-33')">
+                <td>34</td>
+                <td class="coach-name">Rawlf</td>
+                <td>0</td>
+                <td>19</td>
+                <td>16</td>
+                <td>1</td>
+                <td>4</td>
+                <td>15.5</td>
+            </tr>
+        
+                <tr class="team-row coach-33" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890899" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>19</td>
+                    <td>16</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>15.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-34')">
+                <td>35</td>
+                <td class="coach-name">RayMontador</td>
+                <td>0</td>
+                <td>42</td>
+                <td>11</td>
+                <td>8</td>
+                <td>23</td>
+                <td>15</td>
+            </tr>
+        
+                <tr class="team-row coach-34" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892178" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>31</td>
+                    <td>8</td>
+                    <td>6</td>
+                    <td>17</td>
+                    <td>11</td>
+                </tr>
+            
+                <tr class="team-row coach-34" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892172" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>11</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>6</td>
+                    <td>4</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-35')">
+                <td>36</td>
+                <td class="coach-name">lautrehamon</td>
+                <td>0</td>
+                <td>40</td>
+                <td>10</td>
+                <td>9</td>
+                <td>21</td>
+                <td>14.5</td>
+            </tr>
+        
+                <tr class="team-row coach-35" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/893029" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>10</td>
+                    <td>9</td>
+                    <td>21</td>
+                    <td>14.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-36')">
+                <td>37</td>
+                <td class="coach-name">karrashantemi</td>
+                <td>0</td>
+                <td>23</td>
+                <td>13</td>
+                <td>6</td>
+                <td>9</td>
+                <td>14</td>
+            </tr>
+        
+                <tr class="team-row coach-36" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891033" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>23</td>
+                    <td>13</td>
+                    <td>6</td>
+                    <td>9</td>
+                    <td>14</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-37')">
+                <td>38</td>
+                <td class="coach-name">MenonaLoco</td>
+                <td>0</td>
+                <td>18</td>
+                <td>19</td>
+                <td>4</td>
+                <td>9</td>
+                <td>13.5</td>
+            </tr>
+        
+                <tr class="team-row coach-37" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890293" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>18</td>
+                    <td>19</td>
+                    <td>4</td>
+                    <td>9</td>
+                    <td>13.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-38')">
+                <td>39</td>
+                <td class="coach-name">Mineru</td>
+                <td>0</td>
+                <td>25</td>
+                <td>10</td>
+                <td>7</td>
+                <td>8</td>
+                <td>13.5</td>
+            </tr>
+        
+                <tr class="team-row coach-38" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/893193" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>25</td>
+                    <td>10</td>
+                    <td>7</td>
+                    <td>8</td>
+                    <td>13.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-39')">
+                <td>40</td>
+                <td class="coach-name">Tulkas</td>
+                <td>0</td>
+                <td>26</td>
+                <td>9</td>
+                <td>9</td>
+                <td>8</td>
+                <td>13.5</td>
+            </tr>
+        
+                <tr class="team-row coach-39" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892004" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>15</td>
+                    <td>6</td>
+                    <td>6</td>
+                    <td>3</td>
+                    <td>9</td>
+                </tr>
+            
+                <tr class="team-row coach-39" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892001" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>11</td>
+                    <td>3</td>
+                    <td>3</td>
+                    <td>5</td>
+                    <td>4.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-40')">
+                <td>41</td>
+                <td class="coach-name">Azure</td>
+                <td>0</td>
+                <td>16</td>
+                <td>13</td>
+                <td>1</td>
+                <td>2</td>
+                <td>13.5</td>
+            </tr>
+        
+                <tr class="team-row coach-40" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891974" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>9</td>
+                    <td>7</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>7</td>
+                </tr>
+            
+                <tr class="team-row coach-40" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891973" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>6</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>6.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-41')">
+                <td>42</td>
+                <td class="coach-name">KnutOlavaines</td>
+                <td>0</td>
+                <td>40</td>
+                <td>9</td>
+                <td>8</td>
+                <td>23</td>
+                <td>13</td>
+            </tr>
+        
+                <tr class="team-row coach-41" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890909" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>40</td>
+                    <td>9</td>
+                    <td>8</td>
+                    <td>23</td>
+                    <td>13</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-42')">
+                <td>43</td>
+                <td class="coach-name">Rags</td>
+                <td>0</td>
+                <td>33</td>
+                <td>25</td>
+                <td>7</td>
+                <td>26</td>
+                <td>13</td>
+            </tr>
+        
+                <tr class="team-row coach-42" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895170" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>15</td>
+                    <td>20</td>
+                    <td>7</td>
+                    <td>13</td>
+                    <td>8</td>
+                </tr>
+            
+                <tr class="team-row coach-42" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895172" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>18</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>13</td>
+                    <td>5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-43')">
+                <td>44</td>
+                <td class="coach-name">Stoffel</td>
+                <td>0</td>
+                <td>23</td>
+                <td>9</td>
+                <td>6</td>
+                <td>8</td>
+                <td>12</td>
+            </tr>
+        
+                <tr class="team-row coach-43" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/893525" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>23</td>
+                    <td>9</td>
+                    <td>6</td>
+                    <td>8</td>
+                    <td>12</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-44')">
+                <td>45</td>
+                <td class="coach-name">sebotouno</td>
+                <td>0</td>
+                <td>21</td>
+                <td>9</td>
+                <td>5</td>
+                <td>7</td>
+                <td>11.5</td>
+            </tr>
+        
+                <tr class="team-row coach-44" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891969" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>21</td>
+                    <td>9</td>
+                    <td>5</td>
+                    <td>7</td>
+                    <td>11.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-45')">
+                <td>46</td>
+                <td class="coach-name">misterlonestar</td>
+                <td>0</td>
+                <td>21</td>
+                <td>9</td>
+                <td>4</td>
+                <td>8</td>
+                <td>11</td>
+            </tr>
+        
+                <tr class="team-row coach-45" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891519" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>21</td>
+                    <td>9</td>
+                    <td>4</td>
+                    <td>8</td>
+                    <td>11</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-46')">
+                <td>47</td>
+                <td class="coach-name">GAZZATROT</td>
+                <td>0</td>
+                <td>25</td>
+                <td>8</td>
+                <td>6</td>
+                <td>11</td>
+                <td>11</td>
+            </tr>
+        
+                <tr class="team-row coach-46" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/909785" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>25</td>
+                    <td>8</td>
+                    <td>6</td>
+                    <td>11</td>
+                    <td>11</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-47')">
+                <td>48</td>
+                <td class="coach-name">Teppich</td>
+                <td>0</td>
+                <td>24</td>
+                <td>8</td>
+                <td>6</td>
+                <td>11</td>
+                <td>11</td>
+            </tr>
+        
+                <tr class="team-row coach-47" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891415" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>24</td>
+                    <td>8</td>
+                    <td>6</td>
+                    <td>11</td>
+                    <td>11</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-48')">
+                <td>49</td>
+                <td class="coach-name">Jos75</td>
+                <td>0</td>
+                <td>17</td>
+                <td>8</td>
+                <td>3</td>
+                <td>6</td>
+                <td>9.5</td>
+            </tr>
+        
+                <tr class="team-row coach-48" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891719" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>17</td>
+                    <td>8</td>
+                    <td>3</td>
+                    <td>6</td>
+                    <td>9.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-49')">
+                <td>50</td>
+                <td class="coach-name">Rbthma</td>
+                <td>0</td>
+                <td>15</td>
+                <td>7</td>
+                <td>5</td>
+                <td>4</td>
+                <td>9.5</td>
+            </tr>
+        
+                <tr class="team-row coach-49" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890480" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>15</td>
+                    <td>7</td>
+                    <td>5</td>
+                    <td>4</td>
+                    <td>9.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-50')">
+                <td>51</td>
+                <td class="coach-name">whyspeakwhenyoucan</td>
+                <td>0</td>
+                <td>14</td>
+                <td>9</td>
+                <td>1</td>
+                <td>4</td>
+                <td>9.5</td>
+            </tr>
+        
+                <tr class="team-row coach-50" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891638" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>14</td>
+                    <td>9</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>9.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-51')">
+                <td>52</td>
+                <td class="coach-name">badger4</td>
+                <td>0</td>
+                <td>23</td>
+                <td>4</td>
+                <td>10</td>
+                <td>9</td>
+                <td>9</td>
+            </tr>
+        
+                <tr class="team-row coach-51" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891178" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>23</td>
+                    <td>4</td>
+                    <td>10</td>
+                    <td>9</td>
+                    <td>9</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-52')">
+                <td>53</td>
+                <td class="coach-name">Bazakastine</td>
+                <td>0</td>
+                <td>14</td>
+                <td>8</td>
+                <td>3</td>
+                <td>6</td>
+                <td>8.5</td>
+            </tr>
+        
+                <tr class="team-row coach-52" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890273" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>14</td>
+                    <td>8</td>
+                    <td>3</td>
+                    <td>6</td>
+                    <td>8.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-53')">
+                <td>54</td>
+                <td class="coach-name">Sweep12121</td>
+                <td>0</td>
+                <td>23</td>
+                <td>5</td>
+                <td>6</td>
+                <td>12</td>
+                <td>8</td>
+            </tr>
+        
+                <tr class="team-row coach-53" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891120" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>23</td>
+                    <td>5</td>
+                    <td>6</td>
+                    <td>12</td>
+                    <td>8</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-54')">
+                <td>55</td>
+                <td class="coach-name">historic</td>
+                <td>0</td>
+                <td>17</td>
+                <td>4</td>
+                <td>8</td>
+                <td>5</td>
+                <td>8</td>
+            </tr>
+        
+                <tr class="team-row coach-54" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894353" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>17</td>
+                    <td>4</td>
+                    <td>8</td>
+                    <td>5</td>
+                    <td>8</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-55')">
+                <td>56</td>
+                <td class="coach-name">Endzone</td>
+                <td>0</td>
+                <td>12</td>
+                <td>7</td>
+                <td>1</td>
+                <td>4</td>
+                <td>7.5</td>
+            </tr>
+        
+                <tr class="team-row coach-55" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891802" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>12</td>
+                    <td>7</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>7.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-56')">
+                <td>57</td>
+                <td class="coach-name">asteflix</td>
+                <td>0</td>
+                <td>15</td>
+                <td>6</td>
+                <td>2</td>
+                <td>7</td>
+                <td>7</td>
+            </tr>
+        
+                <tr class="team-row coach-56" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890129" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>10</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>5</td>
+                    <td>4</td>
+                </tr>
+            
+                <tr class="team-row coach-56" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890131" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>3</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-57')">
+                <td>58</td>
+                <td class="coach-name">Esraymuk</td>
+                <td>0</td>
+                <td>11</td>
+                <td>6</td>
+                <td>2</td>
+                <td>3</td>
+                <td>7</td>
+            </tr>
+        
+                <tr class="team-row coach-57" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892678" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>4</td>
+                </tr>
+            
+                <tr class="team-row coach-57" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892676" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>3</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-58')">
+                <td>59</td>
+                <td class="coach-name">mrt1212</td>
+                <td>0</td>
+                <td>13</td>
+                <td>3</td>
+                <td>7</td>
+                <td>3</td>
+                <td>6.5</td>
+            </tr>
+        
+                <tr class="team-row coach-58" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890853" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>3</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>4.5</td>
+                </tr>
+            
+                <tr class="team-row coach-58" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890849" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>0</td>
+                    <td>4</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-59')">
+                <td>60</td>
+                <td class="coach-name">realmalteser2</td>
+                <td>0</td>
+                <td>20</td>
+                <td>3</td>
+                <td>6</td>
+                <td>11</td>
+                <td>6</td>
+            </tr>
+        
+                <tr class="team-row coach-59" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891318" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>20</td>
+                    <td>3</td>
+                    <td>6</td>
+                    <td>11</td>
+                    <td>6</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-60')">
+                <td>61</td>
+                <td class="coach-name">Fanky</td>
+                <td>0</td>
+                <td>7</td>
+                <td>5</td>
+                <td>2</td>
+                <td>0</td>
+                <td>6</td>
+            </tr>
+        
+                <tr class="team-row coach-60" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891201" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>4.5</td>
+                </tr>
+            
+                <tr class="team-row coach-60" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891200" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-61')">
+                <td>62</td>
+                <td class="coach-name">Sp00keh</td>
+                <td>0</td>
+                <td>9</td>
+                <td>3</td>
+                <td>5</td>
+                <td>1</td>
+                <td>5.5</td>
+            </tr>
+        
+                <tr class="team-row coach-61" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891548" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>9</td>
+                    <td>3</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>5.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-62')">
+                <td>63</td>
+                <td class="coach-name">Badpublicity</td>
+                <td>0</td>
+                <td>9</td>
+                <td>5</td>
+                <td>3</td>
+                <td>2</td>
+                <td>5.5</td>
+            </tr>
+        
+                <tr class="team-row coach-62" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892265" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>9</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>5.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-63')">
+                <td>64</td>
+                <td class="coach-name">Quarion8</td>
+                <td>0</td>
+                <td>7</td>
+                <td>4</td>
+                <td>3</td>
+                <td>0</td>
+                <td>5.5</td>
+            </tr>
+        
+                <tr class="team-row coach-63" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890220" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>5.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-64')">
+                <td>65</td>
+                <td class="coach-name">Gozer_the_Gozerian</td>
+                <td>0</td>
+                <td>13</td>
+                <td>3</td>
+                <td>5</td>
+                <td>5</td>
+                <td>5.5</td>
+            </tr>
+        
+                <tr class="team-row coach-64" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891622" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>9</td>
+                    <td>3</td>
+                    <td>3</td>
+                    <td>3</td>
+                    <td>4.5</td>
+                </tr>
+            
+                <tr class="team-row coach-64" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891629" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-65')">
+                <td>66</td>
+                <td class="coach-name">stowelly</td>
+                <td>0</td>
+                <td>12</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>5</td>
+            </tr>
+        
+                <tr class="team-row coach-65" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890757" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>12</td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>5</td>
+                    <td>5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-66')">
+                <td>67</td>
+                <td class="coach-name">Roheline_Damlis</td>
+                <td>0</td>
+                <td>10</td>
+                <td>3</td>
+                <td>4</td>
+                <td>3</td>
+                <td>5</td>
+            </tr>
+        
+                <tr class="team-row coach-66" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/914843" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>10</td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-67')">
+                <td>68</td>
+                <td class="coach-name">Jopotzuki</td>
+                <td>0</td>
+                <td>11</td>
+                <td>3</td>
+                <td>3</td>
+                <td>5</td>
+                <td>4.5</td>
+            </tr>
+        
+                <tr class="team-row coach-67" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891508" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>11</td>
+                    <td>3</td>
+                    <td>3</td>
+                    <td>5</td>
+                    <td>4.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-68')">
+                <td>69</td>
+                <td class="coach-name">Lyracian</td>
+                <td>0</td>
+                <td>7</td>
+                <td>3</td>
+                <td>3</td>
+                <td>1</td>
+                <td>4.5</td>
+            </tr>
+        
+                <tr class="team-row coach-68" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891186" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>3</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>4.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-69')">
+                <td>70</td>
+                <td class="coach-name">Rappe</td>
+                <td>0</td>
+                <td>6</td>
+                <td>6</td>
+                <td>1</td>
+                <td>1</td>
+                <td>4.5</td>
+            </tr>
+        
+                <tr class="team-row coach-69" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/899913" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>6</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>4.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-70')">
+                <td>71</td>
+                <td class="coach-name">marcoedaria</td>
+                <td>0</td>
+                <td>7</td>
+                <td>4</td>
+                <td>1</td>
+                <td>2</td>
+                <td>4.5</td>
+            </tr>
+        
+                <tr class="team-row coach-70" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/900035" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>4.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-71')">
+                <td>72</td>
+                <td class="coach-name">cmok</td>
+                <td>0</td>
+                <td>11</td>
+                <td>4</td>
+                <td>1</td>
+                <td>6</td>
+                <td>4.5</td>
+            </tr>
+        
+                <tr class="team-row coach-71" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894679" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>3</td>
+                </tr>
+            
+                <tr class="team-row coach-71" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894668" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>3</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-72')">
+                <td>73</td>
+                <td class="coach-name">Bone</td>
+                <td>0</td>
+                <td>11</td>
+                <td>4</td>
+                <td>1</td>
+                <td>6</td>
+                <td>4.5</td>
+            </tr>
+        
+                <tr class="team-row coach-72" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891895" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>4</td>
+                    <td>3</td>
+                </tr>
+            
+                <tr class="team-row coach-72" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891894" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-73')">
+                <td>74</td>
+                <td class="coach-name">erased000019</td>
+                <td>0</td>
+                <td>8</td>
+                <td>4</td>
+                <td>0</td>
+                <td>4</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-73" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890148" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>8</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>4</td>
+                    <td>4</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-74')">
+                <td>75</td>
+                <td class="coach-name">Stevar</td>
+                <td>0</td>
+                <td>7</td>
+                <td>2</td>
+                <td>4</td>
+                <td>1</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-74" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891423" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>3.5</td>
+                </tr>
+            
+                <tr class="team-row coach-74" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891424" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-75')">
+                <td>76</td>
+                <td class="coach-name">Sycod</td>
+                <td>0</td>
+                <td>6</td>
+                <td>4</td>
+                <td>0</td>
+                <td>2</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-75" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/898219" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>4</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-76')">
+                <td>77</td>
+                <td class="coach-name">pdarbs</td>
+                <td>0</td>
+                <td>17</td>
+                <td>3</td>
+                <td>2</td>
+                <td>12</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-76" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/887635" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>11</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>7</td>
+                    <td>3.5</td>
+                </tr>
+            
+                <tr class="team-row coach-76" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890968" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>5</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-77')">
+                <td>78</td>
+                <td class="coach-name">VoldemortsCleaner</td>
+                <td>0</td>
+                <td>9</td>
+                <td>3</td>
+                <td>2</td>
+                <td>5</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-77" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/905995" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>9</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>5</td>
+                    <td>4</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-78')">
+                <td>79</td>
+                <td class="coach-name">LordPetru</td>
+                <td>0</td>
+                <td>26</td>
+                <td>3</td>
+                <td>2</td>
+                <td>21</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-78" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/897732" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>26</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>21</td>
+                    <td>4</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-79')">
+                <td>80</td>
+                <td class="coach-name">Arcayn</td>
+                <td>0</td>
+                <td>6</td>
+                <td>4</td>
+                <td>0</td>
+                <td>2</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-79" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892753" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>4</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-80')">
+                <td>81</td>
+                <td class="coach-name">smed1986</td>
+                <td>0</td>
+                <td>7</td>
+                <td>2</td>
+                <td>4</td>
+                <td>1</td>
+                <td>4</td>
+            </tr>
+        
+                <tr class="team-row coach-80" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891021" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>3</td>
+                </tr>
+            
+                <tr class="team-row coach-80" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891020" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-81')">
+                <td>82</td>
+                <td class="coach-name">Flytime</td>
+                <td>0</td>
+                <td>7</td>
+                <td>3</td>
+                <td>1</td>
+                <td>3</td>
+                <td>3.5</td>
+            </tr>
+        
+                <tr class="team-row coach-81" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891132" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>3</td>
+                    <td>3.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-82')">
+                <td>83</td>
+                <td class="coach-name">Lupus76</td>
+                <td>0</td>
+                <td>4</td>
+                <td>3</td>
+                <td>1</td>
+                <td>0</td>
+                <td>3.5</td>
+            </tr>
+        
+                <tr class="team-row coach-82" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/896757" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>3.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-83')">
+                <td>84</td>
+                <td class="coach-name">BiBi</td>
+                <td>0</td>
+                <td>5</td>
+                <td>2</td>
+                <td>2</td>
+                <td>1</td>
+                <td>3</td>
+            </tr>
+        
+                <tr class="team-row coach-83" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891723" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-84')">
+                <td>85</td>
+                <td class="coach-name">TroyG87</td>
+                <td>0</td>
+                <td>7</td>
+                <td>3</td>
+                <td>0</td>
+                <td>4</td>
+                <td>3</td>
+            </tr>
+        
+                <tr class="team-row coach-84" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892049" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>4</td>
+                    <td>3</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-85')">
+                <td>86</td>
+                <td class="coach-name">Loucyber</td>
+                <td>0</td>
+                <td>6</td>
+                <td>3</td>
+                <td>0</td>
+                <td>3</td>
+                <td>3</td>
+            </tr>
+        
+                <tr class="team-row coach-85" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892998" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>2</td>
+                </tr>
+            
+                <tr class="team-row coach-85" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892996" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-86')">
+                <td>87</td>
+                <td class="coach-name">gosmalalt</td>
+                <td>0</td>
+                <td>6</td>
+                <td>3</td>
+                <td>0</td>
+                <td>3</td>
+                <td>3</td>
+            </tr>
+        
+                <tr class="team-row coach-86" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890973" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            
+                <tr class="team-row coach-86" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890917" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-87')">
+                <td>88</td>
+                <td class="coach-name">Kondor</td>
+                <td>0</td>
+                <td>8</td>
+                <td>1</td>
+                <td>3</td>
+                <td>4</td>
+                <td>2.5</td>
+            </tr>
+        
+                <tr class="team-row coach-87" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890171" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>8</td>
+                    <td>1</td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>2.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-88')">
+                <td>89</td>
+                <td class="coach-name">Juanolo</td>
+                <td>0</td>
+                <td>12</td>
+                <td>2</td>
+                <td>1</td>
+                <td>9</td>
+                <td>2.5</td>
+            </tr>
+        
+                <tr class="team-row coach-88" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894258" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>12</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>9</td>
+                    <td>2.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-89')">
+                <td>90</td>
+                <td class="coach-name">Bagouze</td>
+                <td>0</td>
+                <td>7</td>
+                <td>1</td>
+                <td>3</td>
+                <td>3</td>
+                <td>2.5</td>
+            </tr>
+        
+                <tr class="team-row coach-89" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892097" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>7</td>
+                    <td>1</td>
+                    <td>3</td>
+                    <td>3</td>
+                    <td>2.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-90')">
+                <td>91</td>
+                <td class="coach-name">grant85</td>
+                <td>0</td>
+                <td>9</td>
+                <td>2</td>
+                <td>1</td>
+                <td>6</td>
+                <td>2.5</td>
+            </tr>
+        
+                <tr class="team-row coach-90" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895739" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>3</td>
+                    <td>1.5</td>
+                </tr>
+            
+                <tr class="team-row coach-90" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895742" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-91')">
+                <td>92</td>
+                <td class="coach-name">ramchop</td>
+                <td>0</td>
+                <td>4</td>
+                <td>2</td>
+                <td>1</td>
+                <td>1</td>
+                <td>2.5</td>
+            </tr>
+        
+                <tr class="team-row coach-91" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890444" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>2.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-92')">
+                <td>93</td>
+                <td class="coach-name">El_Bernardo</td>
+                <td>0</td>
+                <td>4</td>
+                <td>2</td>
+                <td>1</td>
+                <td>1</td>
+                <td>2.5</td>
+            </tr>
+        
+                <tr class="team-row coach-92" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/898016" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>2.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-93')">
+                <td>94</td>
+                <td class="coach-name">Sharper</td>
+                <td>0</td>
+                <td>6</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>2</td>
+            </tr>
+        
+                <tr class="team-row coach-93" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891790" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-94')">
+                <td>95</td>
+                <td class="coach-name">lepoulpe</td>
+                <td>0</td>
+                <td>5</td>
+                <td>1</td>
+                <td>2</td>
+                <td>2</td>
+                <td>2</td>
+            </tr>
+        
+                <tr class="team-row coach-94" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895467" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-95')">
+                <td>96</td>
+                <td class="coach-name">Fightingmongoose</td>
+                <td>0</td>
+                <td>3</td>
+                <td>2</td>
+                <td>0</td>
+                <td>1</td>
+                <td>2</td>
+            </tr>
+        
+                <tr class="team-row coach-95" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891853" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-96')">
+                <td>97</td>
+                <td class="coach-name">MrNomad</td>
+                <td>0</td>
+                <td>2</td>
+                <td>2</td>
+                <td>0</td>
+                <td>0</td>
+                <td>2</td>
+            </tr>
+        
+                <tr class="team-row coach-96" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891180" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-97')">
+                <td>98</td>
+                <td class="coach-name">dejavierto</td>
+                <td>0</td>
+                <td>5</td>
+                <td>1</td>
+                <td>2</td>
+                <td>2</td>
+                <td>2</td>
+            </tr>
+        
+                <tr class="team-row coach-97" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891166" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-98')">
+                <td>99</td>
+                <td class="coach-name">razzlestorm</td>
+                <td>0</td>
+                <td>5</td>
+                <td>1</td>
+                <td>2</td>
+                <td>2</td>
+                <td>2</td>
+            </tr>
+        
+                <tr class="team-row coach-98" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892459" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-99')">
+                <td>100</td>
+                <td class="coach-name">Hathi91</td>
+                <td>0</td>
+                <td>15</td>
+                <td>1</td>
+                <td>1</td>
+                <td>13</td>
+                <td>1.5</td>
+            </tr>
+        
+                <tr class="team-row coach-99" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892079" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>15</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>13</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-100')">
+                <td>101</td>
+                <td class="coach-name">Ugo_Iuri_Ramirez</td>
+                <td>0</td>
+                <td>8</td>
+                <td>1</td>
+                <td>1</td>
+                <td>6</td>
+                <td>1.5</td>
+            </tr>
+        
+                <tr class="team-row coach-100" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/896194" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>8</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>6</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-101')">
+                <td>102</td>
+                <td class="coach-name">Kaltenland</td>
+                <td>0</td>
+                <td>3</td>
+                <td>1</td>
+                <td>1</td>
+                <td>1</td>
+                <td>1.5</td>
+            </tr>
+        
+                <tr class="team-row coach-101" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/900651" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-102')">
+                <td>103</td>
+                <td class="coach-name">D_Arquebus</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1.5</td>
+            </tr>
+        
+                <tr class="team-row coach-102" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891572" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-103')">
+                <td>104</td>
+                <td class="coach-name">chimp2010</td>
+                <td>0</td>
+                <td>5</td>
+                <td>1</td>
+                <td>1</td>
+                <td>3</td>
+                <td>1.5</td>
+            </tr>
+        
+                <tr class="team-row coach-103" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890249" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>1</td>
+                </tr>
+            
+                <tr class="team-row coach-103" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890250" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-104')">
+                <td>105</td>
+                <td class="coach-name">Zoltaen</td>
+                <td>0</td>
+                <td>3</td>
+                <td>1</td>
+                <td>1</td>
+                <td>1</td>
+                <td>1.5</td>
+            </tr>
+        
+                <tr class="team-row coach-104" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/894389" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-105')">
+                <td>106</td>
+                <td class="coach-name">lohu</td>
+                <td>0</td>
+                <td>6</td>
+                <td>0</td>
+                <td>2</td>
+                <td>4</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-105" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891427" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>4</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-106')">
+                <td>107</td>
+                <td class="coach-name">T_Witch</td>
+                <td>0</td>
+                <td>4</td>
+                <td>0</td>
+                <td>2</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-106" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/896508" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-107')">
+                <td>108</td>
+                <td class="coach-name">ianuk77</td>
+                <td>0</td>
+                <td>6</td>
+                <td>1</td>
+                <td>0</td>
+                <td>5</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-107" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891072" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>6</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>5</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-108')">
+                <td>109</td>
+                <td class="coach-name">Thz</td>
+                <td>0</td>
+                <td>4</td>
+                <td>0</td>
+                <td>2</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-108" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/896939" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-109')">
+                <td>110</td>
+                <td class="coach-name">abrazaba</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-109" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/893283" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-110')">
+                <td>111</td>
+                <td class="coach-name">AunoAdam</td>
+                <td>0</td>
+                <td>4</td>
+                <td>1</td>
+                <td>0</td>
+                <td>3</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-110" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/896806" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-111')">
+                <td>112</td>
+                <td class="coach-name">Dalfort</td>
+                <td>0</td>
+                <td>4</td>
+                <td>0</td>
+                <td>2</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-111" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890276" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-112')">
+                <td>113</td>
+                <td class="coach-name">z0ddrag0n</td>
+                <td>0</td>
+                <td>4</td>
+                <td>1</td>
+                <td>0</td>
+                <td>3</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-112" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/900064" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-113')">
+                <td>114</td>
+                <td class="coach-name">Malodoror</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-113" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891198" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-114')">
+                <td>115</td>
+                <td class="coach-name">Wozzaa</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-114" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890185" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+                <tr class="team-row coach-114" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890184" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-115')">
+                <td>116</td>
+                <td class="coach-name">Sharkrudi</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-115" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891254" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-116')">
+                <td>117</td>
+                <td class="coach-name">Calthor</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-116" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890808" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-117')">
+                <td>118</td>
+                <td class="coach-name">Lorebass</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-117" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890876" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-118')">
+                <td>119</td>
+                <td class="coach-name">Klazam</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-118" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/908434" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-119')">
+                <td>120</td>
+                <td class="coach-name">azzroag</td>
+                <td>0</td>
+                <td>3</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-119" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891832" target="_blank">
+                            High Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-120')">
+                <td>121</td>
+                <td class="coach-name">Karaghul</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-120" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/899038" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-121')">
+                <td>122</td>
+                <td class="coach-name">UncleMortimer</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-121" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/898547" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-122')">
+                <td>123</td>
+                <td class="coach-name">MarySue</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-122" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/891778" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-123')">
+                <td>124</td>
+                <td class="coach-name">mushoomy</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-123" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890432" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-124')">
+                <td>125</td>
+                <td class="coach-name">Palled33</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-124" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/895203" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-125')">
+                <td>126</td>
+                <td class="coach-name">FearChaos</td>
+                <td>0</td>
+                <td>3</td>
+                <td>1</td>
+                <td>0</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+        
+                <tr class="team-row coach-125" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892295" target="_blank">
+                            Wood Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>1</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-126')">
+                <td>127</td>
+                <td class="coach-name">Kaze</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0.5</td>
+            </tr>
+        
+                <tr class="team-row coach-126" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/902763" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-127')">
+                <td>128</td>
+                <td class="coach-name">Luohghcra</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0.5</td>
+            </tr>
+        
+                <tr class="team-row coach-127" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890288" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-128')">
+                <td>129</td>
+                <td class="coach-name">Kirou</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>1</td>
+                <td>1</td>
+                <td>0.5</td>
+            </tr>
+        
+                <tr class="team-row coach-128" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892096" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>2</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-129')">
+                <td>130</td>
+                <td class="coach-name">Oly1987</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0.5</td>
+            </tr>
+        
+                <tr class="team-row coach-129" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/892104" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-130')">
+                <td>131</td>
+                <td class="coach-name">Naama</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0.5</td>
+            </tr>
+        
+                <tr class="team-row coach-130" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/890268" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-131')">
+                <td>132</td>
+                <td class="coach-name">Hisahsi</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0.5</td>
+            </tr>
+        
+                <tr class="team-row coach-131" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/901517" target="_blank">
+                            Dark Elf
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+            <tr class="coach-row" onclick="toggleCoach('coach-132')">
+                <td>133</td>
+                <td class="coach-name">thoralf</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0.5</td>
+            </tr>
+        
+                <tr class="team-row coach-132" style="display: none;">
+                    <td></td>
+                    <td class="team-name">
+                        <a href="https://fumbbl.com/t/841873" target="_blank">
+                            Elven Union
+                        </a>
+                    </td>
+                    <td>No</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0.5</td>
+                </tr>
+            
+    </tbody>
+</table>
+
+<script>
+function toggleCoach(coachId) {
+    const rows = document.querySelectorAll(".team-row");
+    const selectedRows = document.querySelectorAll("." + coachId);
+
+    const isOpen =
+        selectedRows.length > 0 &&
+        selectedRows[0].style.display !== "none";
+
+    // Zunächst alle Teamzeilen schließen
+    rows.forEach(row => {
+        row.style.display = "none";
+    });
+
+    // Nur die ausgewählte Gruppe öffnen,
+    // sofern sie vorher geschlossen war
+    if (!isOpen) {
+        selectedRows.forEach(row => {
+            row.style.display = "table-row";
+        });
+    }
+}
+</script>
+
+</body>
+</html>
