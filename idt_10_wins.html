@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,10 +8,11 @@
 <title>IronDwarf Trophy - Elf 10 Wins</title>
 
 <style>
+
     body {
         font-family: Arial, sans-serif;
-        margin: 20px;
         background: #f4f4f4;
+        margin: 20px;
         color: #222;
     }
 
@@ -19,10 +21,22 @@
         margin-bottom: 8px;
     }
 
+    h2 {
+        font-size: 18px;
+        margin-top: 28px;
+        margin-bottom: 10px;
+    }
+
     .info {
-        font-size: 12px;
-        color: #555;
-        margin-bottom: 18px;
+        font-size: 13px;
+        color: #666;
+        margin-bottom: 8px;
+    }
+
+    .explanation {
+        font-size: 13px;
+        color: #666;
+        margin-bottom: 20px;
     }
 
     .table-container {
@@ -31,42 +45,67 @@
     }
 
     table {
-        border-collapse: collapse;
         width: 100%;
-        min-width: 650px;
+        border-collapse: collapse;
         background: white;
-    }
-
-    th, td {
-        padding: 9px 12px;
-        border-bottom: 1px solid #ddd;
-        text-align: center;
         font-size: 13px;
     }
 
     th {
         background: #333;
         color: white;
+        padding: 10px;
+        text-align: left;
+        white-space: nowrap;
     }
 
     td {
-        line-height: 1.7;
+        padding: 10px;
+        border: 1px solid #ddd;
+        vertical-align: top;
+        line-height: 1.6;
     }
 
     .season {
         background: #e8e8e8;
         font-weight: bold;
+        white-space: nowrap;
         width: 70px;
     }
 
-    tr:hover td {
-        background: #f0f0f0;
+    tr:nth-child(even) td:not(.season) {
+        background: #fafafa;
     }
 
-    tr:hover .season {
-        background: #d8d8d8;
+    .award-table {
+        width: auto;
+        min-width: 350px;
     }
+
+    .award-count {
+        background: #e8e8e8;
+        font-weight: bold;
+        text-align: center;
+        white-space: nowrap;
+        width: 70px;
+    }
+
+    @media (max-width: 700px) {
+        body {
+            margin: 10px;
+        }
+
+        .table-container table {
+            min-width: 700px;
+        }
+
+        .award-table {
+            min-width: 350px;
+        }
+    }
+
 </style>
+
 </head>
 
 <body>
@@ -74,18 +113,22 @@
 <h1>IronDwarf Trophy - Elf 10 Wins</h1>
 
 <div class="info">
-    Seasons: 13-18
-    |
-    Minimum wins: 10
-    |
-    Rosters: Dark Elf, High Elf, Wood Elf, Elven Union
-    |
+    Seasons 13–18 |
+    Rosters: Dark Elf, High Elf, Wood Elf, Elven Union |
+    Minimum wins: 10 |
+    Coaches: 22 |
     Qualified entries: 30
+</div>
+
+<div class="explanation">
+    The number in brackets indicates the number of wins achieved by the respective team in that season.
+    Bold entries highlight the highest number of wins achieved with each roster.
 </div>
 
 <div class="table-container">
 
 <table>
+
     <thead>
         <tr>
             <th>Season</th>
@@ -98,88 +141,109 @@
 
     <tbody>
         
-            <tr>
-                <td class="season">13</td>
-        
-                <td>Malmir<br>Naama</td>
-            
-                <td>Naama</td>
-            
-                <td>Elyod</td>
-            
-                <td>Naama<br>RickWreckless</td>
-            
-            </tr>
-        
-            <tr>
-                <td class="season">14</td>
-        
-                <td>Fermano</td>
-            
-                <td>&mdash;</td>
-            
-                <td>fxiii</td>
-            
-                <td>Elyod</td>
-            
-            </tr>
-        
-            <tr>
-                <td class="season">15</td>
-        
-                <td>Fermano<br>Thoriin</td>
-            
-                <td>&mdash;</td>
-            
-                <td>&mdash;</td>
-            
-                <td>&mdash;</td>
-            
-            </tr>
-        
-            <tr>
-                <td class="season">16</td>
-        
-                <td>&mdash;</td>
-            
-                <td>Bazakastine<br>MartinSeptim</td>
-            
-                <td>Java</td>
-            
-                <td>&mdash;</td>
-            
-            </tr>
-        
-            <tr>
-                <td class="season">17</td>
-        
-                <td>&mdash;</td>
-            
-                <td>MattDakka<br>MTM<br>Rijssiej<br>Thoriin<br>Willking</td>
-            
-                <td>Bazakastine<br>fabienL<br>MarcosGrande</td>
-            
-                <td>spelledaren</td>
-            
-            </tr>
-        
-            <tr>
-                <td class="season">18</td>
-        
-                <td>MisspelledTree</td>
-            
-                <td>Elyod<br>MRnobody<br>mvebe<br>Naama</td>
-            
-                <td>Beltroniko<br>Dubiousmongoose</td>
-            
-                <td>&mdash;</td>
-            
-            </tr>
-        
+        <tr>
+            <td class="season">13</td>
+            <td>Malmir (11)<br>Naama (11)</td>
+            <td>Naama (11)</td>
+            <td><strong>Elyod (24)</strong></td>
+            <td><strong>Naama (12)</strong><br>RickWreckless (11)</td>
+        </tr>
+    
+
+        <tr>
+            <td class="season">14</td>
+            <td><strong>Fermano (15)</strong></td>
+            <td>&mdash;</td>
+            <td>fxiii (14)</td>
+            <td>Elyod (11)</td>
+        </tr>
+    
+
+        <tr>
+            <td class="season">15</td>
+            <td>Fermano (11)<br>Thoriin (11)</td>
+            <td>&mdash;</td>
+            <td>&mdash;</td>
+            <td>&mdash;</td>
+        </tr>
+    
+
+        <tr>
+            <td class="season">16</td>
+            <td>&mdash;</td>
+            <td>Bazakastine (14)<br>MartinSeptim (12)</td>
+            <td>Java (10)</td>
+            <td>&mdash;</td>
+        </tr>
+    
+
+        <tr>
+            <td class="season">17</td>
+            <td>&mdash;</td>
+            <td><strong>MattDakka (16)</strong><br>Willking (14)<br>MTM (10)<br>Rijssiej (10)<br>Thoriin (10)</td>
+            <td>Bazakastine (12)<br>fabienL (10)<br>MarcosGrande (10)</td>
+            <td>spelledaren (11)</td>
+        </tr>
+    
+
+        <tr>
+            <td class="season">18</td>
+            <td>MisspelledTree (10)</td>
+            <td>MRnobody (14)<br>mvebe (14)<br>Elyod (12)<br>Naama (12)</td>
+            <td>Beltroniko (13)<br>Dubiousmongoose (10)</td>
+            <td>&mdash;</td>
+        </tr>
+    
     </tbody>
+
 </table>
 
 </div>
+
+<h2>Awarded Coaches (22)</h2>
+
+<div class="explanation">
+    Coaches are grouped by the number of qualifying entries they achieved.
+    Bold names indicate coaches who have earned at least one award with all four Elf rosters.
+</div>
+
+<table class="award-table">
+
+    <thead>
+        <tr>
+            <th>Awards</th>
+            <th>Coaches</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        
+        <tr>
+            <td class="award-count">4</td>
+            <td>Naama</td>
+        </tr>
+    
+
+        <tr>
+            <td class="award-count">3</td>
+            <td>Elyod</td>
+        </tr>
+    
+
+        <tr>
+            <td class="award-count">2</td>
+            <td>Bazakastine, Fermano, Thoriin</td>
+        </tr>
+    
+
+        <tr>
+            <td class="award-count">1</td>
+            <td>Beltroniko, Dubiousmongoose, fabienL, fxiii, Java, Malmir, MarcosGrande, MartinSeptim, MattDakka, MisspelledTree, MRnobody, MTM, mvebe, RickWreckless, Rijssiej, spelledaren, Willking</td>
+        </tr>
+    
+    </tbody>
+
+</table>
 
 </body>
 </html>
