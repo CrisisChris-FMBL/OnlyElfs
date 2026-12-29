@@ -22,7 +22,14 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-
+          
+      - name: Test FUMBBL connection
+        run: |
+          echo "Checking DNS..."
+          getent hosts fumbbl.com
+          echo "Checking HTTPS connection..."
+          curl -sS -o /dev/null -w "HTTP status: %{http_code}\n" --connect-timeout 15 --max-time 30 https://fumbbl.com/api/boxtrophy/standings
+          
       - name: Run current_gh.js
         run: node current_gh.js
 
