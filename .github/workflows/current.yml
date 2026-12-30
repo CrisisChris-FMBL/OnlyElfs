@@ -24,20 +24,26 @@ jobs:
           node-version: 22
 
       - name: Test FUMBBL connection
+        shell: pwsh
         run: |
-          echo "Checking DNS..."
-          getent hosts fumbbl.com
+          Write-Host "Checking DNS..."
+          Resolve-DnsName fumbbl.com
 
-          echo "Checking HTTPS connection..."
-          curl -sS -o /dev/null \
-            -w "HTTP status: %{http_code}\n" \
-            --connect-timeout 45 \
-            --max-time 90 \
-            --retry 3 \
-            --retry-delay 15 \
-            --retry-all-errors \
-            --retry-max-time 360 \
+          Write-Host "Checking HTTPS connection..."
+
+          curl.exe -sS -o NUL `
+            -w "HTTP status: %{http_code}`n" `
+            --connect-timeout 45 `
+            --max-time 90 `
+            --retry 3 `
+            --retry-delay 15 `
+            --retry-all-errors `
+            --retry-max-time 360 `
             https://fumbbl.com/api/boxtrophy/standings
+
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }
 
       - name: Run current_gh.js with retries
         run: |
