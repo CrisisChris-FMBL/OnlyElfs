@@ -1,4 +1,5 @@
 
+
 name: Update Current Season
 
 on:
@@ -46,28 +47,47 @@ jobs:
           }
 
       - name: Run current_gh.js with retries
+        shell: pwsh
         run: |
-          for attempt in 1 2 3; do
-            echo "Attempt $attempt of 3..."
+          for ($attempt = 1; $attempt -le 3; $attempt++) {
+            Write-Host "Attempt $attempt of 3..."
 
-            if node current_gh.js; then
-              echo "Script completed successfully."
+            node current_gh.js
+
+            if ($LASTEXITCODE -eq 0) {
+              Write-Host "Script completed successfully."
               exit 0
-            fi
+            }
 
-            if [ "$attempt" -lt 3 ]; then
-              echo "Script failed. Waiting 15 seconds before retry..."
-              sleep 15
-            fi
-          done
+            if ($attempt -lt 3) {
+              Write-Host "Script failed. Waiting 15 seconds before retry..."
+              Start-Sleep -Seconds 15
+            }
+          }
 
-          echo "Script failed after 3 attempts."
+          Write-Host "Script failed after 3 attempts."
           exit 1
 
       - name: Commit updated standings.html
+        shell: pwsh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add standings.html
-          git diff --cached --quiet || git commit -m "Update current season standings"
+
+          git diff --cached --quiet
+
+          if ($LASTEXITCODE -ne 0) {
+            git commit -m "Update current season standings"
+
+            if ($LASTEXITCODE -ne 0) {
+              exit $LASTEXITCODE
+            }
+          }
+
           git push
+
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }
